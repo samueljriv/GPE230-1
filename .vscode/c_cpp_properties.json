@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "name": "MainEditor Editor Linux Development (Main)",
+            "compilerPath": "/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+            "compilerArgs": [
+                "-isysroot",
+                "/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "clang-x64",
+            "configurationProvider": "epic.ue",
+            "compileCommands": [
+                "/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main.json"
+            ]
+        },
+        {
+            "name": "Linux",
+            "compilerPath": "/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+            "compilerArgs": [
+                "-isysroot",
+                "/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "clang-x64",
+            "configurationProvider": "epic.ue",
+            "compileCommands": [
+                "/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Default.json"
+            ]
+        }
+    ],
+    "version": 4
+}

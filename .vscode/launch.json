@@ -1,0 +1,121 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Launch Main (Debug)",
+			"request": "launch",
+			"program": "/home/him/Documents/Unreal Projects/Main/Binaries/Linux/UnrealGame-Linux-Debug",
+			"preLaunchTask": "Main Linux Debug Build",
+			"args": [
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch Main (DebugGame)",
+			"request": "launch",
+			"program": "/home/him/Documents/Unreal Projects/Main/Binaries/Linux/UnrealGame-Linux-DebugGame",
+			"preLaunchTask": "Main Linux DebugGame Build",
+			"args": [
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch Main (Development)",
+			"request": "launch",
+			"program": "/home/him/Documents/Unreal Projects/Main/Binaries/Linux/UnrealGame",
+			"preLaunchTask": "Main Linux Development Build",
+			"args": [
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch Main (Test)",
+			"request": "launch",
+			"program": "/home/him/Documents/Unreal Projects/Main/Binaries/Linux/UnrealGame-Linux-Test",
+			"preLaunchTask": "Main Linux Test Build",
+			"args": [
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch Main (Shipping)",
+			"request": "launch",
+			"program": "/home/him/Documents/Unreal Projects/Main/Binaries/Linux/UnrealGame-Linux-Shipping",
+			"preLaunchTask": "Main Linux Shipping Build",
+			"args": [
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch MainEditor (Debug)",
+			"request": "launch",
+			"program": "/home/him/Unreal/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+			"preLaunchTask": "MainEditor Linux Debug Build",
+			"args": [
+				"/home/him/Documents/Unreal Projects/Main/Main.uproject"
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch MainEditor (DebugGame)",
+			"request": "launch",
+			"program": "/home/him/Unreal/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+			"preLaunchTask": "MainEditor Linux DebugGame Build",
+			"args": [
+				"/home/him/Documents/Unreal Projects/Main/Main.uproject"
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Launch MainEditor (Development)",
+			"request": "launch",
+			"program": "/home/him/Unreal/Engine/Binaries/Linux/UnrealEditor",
+			"preLaunchTask": "MainEditor Linux Development Build",
+			"args": [
+				"/home/him/Documents/Unreal Projects/Main/Main.uproject"
+			],
+			"cwd": "/home/him/Unreal",
+			"type": "cppdbg",
+			"visualizerFile": "/home/him/Unreal/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+			"showDisplayString": true
+		},
+		{
+			"name": "Generate Project Files",
+			"type": "coreclr",
+			"request": "launch",
+			"program": "/home/him/Unreal/Engine/Build/BatchFiles/RunUBT.bat",
+			"args": [
+				"-projectfiles",
+				"-vscode",
+				"-project=/home/him/Documents/Unreal Projects/Main/Main.uproject",
+				"-game",
+				"-engine"
+			],
+			"console": "internalConsole",
+			"internalConsoleOptions": "openOnSessionStart",
+			"stopAtEntry": false,
+			"cwd": "/home/him/Unreal"
+		}
+	]
+}

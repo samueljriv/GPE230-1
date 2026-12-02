@@ -1,0 +1,58 @@
+[
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/Main.Build.cs",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/Main.cpp",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/Main.h",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/MazeCharacter.cpp",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/MazeCharacter.h",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/MazeGameMode.cpp",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	},
+	{
+		"file": "/home/him/Documents/Unreal Projects/Main/Source/Main/MazeGameMode.h",
+		"arguments": [
+			"/home/him/Unreal/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v21_clang-15.0.1-centos7/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/him/Documents/Unreal Projects/Main/.vscode/compileCommands_Main/Main.379.rsp"
+		],
+		"directory": "/home/him/Unreal/Engine/Source"
+	}
+]
